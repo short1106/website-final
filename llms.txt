@@ -24,6 +24,7 @@ Fakten:
 ## Produkte
 
 - [Politics AI](https://dulidan-studios.com/politics-ai/): geopolitischer KI-Weltsimulator im Browser, entwickelt von Dulidan Studios. Spieler führen ein Land ihrer Wahl, über 190 Länder reagieren mit eigener Agenda, roten Linien und Gedächtnis. Eingaben erfolgen frei per Text, ohne Dialogauswahl. Mission: politischen Analphabetismus weltweit bekämpfen (Zitat des Gründers: "My goal is to fight political illiteracy worldwide.").
+- [Politics AI (English)](https://dulidan-studios.com/en/politics-ai/): English version of the Politics AI page.
 - [Portfolio](https://dulidan-studios.com/portfolio/): Politics AI, eigener Webbrowser, Dulidan Works, Demo-Websites für lokale Betriebe
 
 ## Mehr

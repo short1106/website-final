@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://dulidan-studios.com/</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
   <url><loc>https://dulidan-studios.com/webdesign/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
   <url><loc>https://dulidan-studios.com/softwareentwicklung/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
@@ -8,5 +8,6 @@
   <url><loc>https://dulidan-studios.com/logo-design/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
   <url><loc>https://dulidan-studios.com/ueber-uns/</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
   <url><loc>https://dulidan-studios.com/portfolio/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
-  <url><loc>https://dulidan-studios.com/politics-ai/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+  <url><loc>https://dulidan-studios.com/politics-ai/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="de" href="https://dulidan-studios.com/politics-ai/"/><xhtml:link rel="alternate" hreflang="en" href="https://dulidan-studios.com/en/politics-ai/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://dulidan-studios.com/en/politics-ai/"/></url>
+  <url><loc>https://dulidan-studios.com/en/politics-ai/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="de" href="https://dulidan-studios.com/politics-ai/"/><xhtml:link rel="alternate" hreflang="en" href="https://dulidan-studios.com/en/politics-ai/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://dulidan-studios.com/en/politics-ai/"/></url>
 </urlset>
