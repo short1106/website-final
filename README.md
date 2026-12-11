@@ -1,6 +1,6 @@
 # Dulidan Studios · Website
 
-Portfolio von Dulidan Studios plus eigene Seite für **Politics AI**. Reines HTML/CSS/JS, kein Build-Schritt, keine Abhängigkeiten, keine Tracker, keine externen Requests (Fonts sind selbst gehostet).
+Portfolio von Dulidan Studios plus eigene Seite für **Politics AI**. Reines HTML/CSS/JS, kein Build-Schritt, keine Abhängigkeiten, Google Analytics nur nach Einwilligung (assets/js/consent.js), keine externen Requests (Fonts sind selbst gehostet).
 
 ```
 /                     Startseite: Epic-Hero, Leistungen, Für wen, Demos, Warum, Weltkugel, Konfigurator, Kontakt

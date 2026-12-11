@@ -1,7 +1,7 @@
 /* Dulidan Studios · Einwilligung für Google Analytics (DSGVO / TDDDG § 25)
    Analytics wird erst geladen, wenn die Person aktiv zustimmt. Ohne GA_ID passiert gar nichts. */
 (() => {
-  const GA_ID = ""; // Mess-ID aus Google Analytics eintragen, z. B. "G-ABC123XYZ"
+  const GA_ID = "G-4ZWJY4CQ96"; // Mess-ID aus Google Analytics eintragen, z. B. "G-ABC123XYZ"
   if (!/^G-[A-Z0-9]+$/.test(GA_ID)) return;
 
   const KEY = "dd_consent_v1";
