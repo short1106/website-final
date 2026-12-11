@@ -7,7 +7,7 @@
   const KEY = "dd_consent_v1";
   const get = () => { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
   const set = v => { try { localStorage.setItem(KEY, v); } catch (e) { } };
-  const lang = (() => { try { return localStorage.getItem("dd_lang") === "en" ? "en" : "de"; } catch (e) { return "de"; } })();
+  const lang = (() => { if (/^en/i.test(document.documentElement.lang)) return "en"; try { return localStorage.getItem("dd_lang") === "en" ? "en" : "de"; } catch (e) { return "de"; } })();
   const T = (de, en) => (lang === "en" ? en : de);
 
   let loaded = false;
