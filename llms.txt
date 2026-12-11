@@ -8,7 +8,7 @@ Fakten:
 - Zertifizierung: Content Marketing Certified, HubSpot Academy (Shaquille El Moussaoui), gültig vom 2. Dezember 2026 bis 31. Dezember 2028
 - Gegründet: 11. Juni 2026
 - Sitz: Theodor-Fontane-Weg 11, 74613 Öhringen, Deutschland
-- Kontakt: info@dulidan-studios.com
+- Kontakt: info@dulidan-studios.com, Telefon +49 152 07049499
 - Website: https://dulidan-studios.com/
 - GitHub: https://github.com/short1106
 - Eigene Produkte: Politics AI (KI-Weltsimulator im Browser), ein eigener Webbrowser, Dulidan Works (eigene Arbeitsumgebung)
