@@ -3,23 +3,45 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>404 · Dulidan Studios</title>
+<title>Seite nicht gefunden (404) · Dulidan Studios</title>
+<meta name="description" content="Diese Seite gibt es bei Dulidan Studios nicht. Hier geht es zurück zur Startseite, zu den Leistungen, zum Portfolio und zu Politics AI.">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#07060b">
 <link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="stylesheet" href="/assets/css/main.css">
+<style>
+.nf-links{display:grid;gap:10px;margin-top:44px;max-width:760px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));list-style:none;padding:0}
+.nf-links a{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--text);transition:border-color .25s,background .25s}
+.nf-links a:hover{border-color:var(--mag);background:rgba(192,32,184,.08)}
+.nf-links span{color:var(--dim);font-size:12px}
+</style>
 </head>
 <body>
 <div class="bg-grid" aria-hidden="true"></div>
 <div class="bg-glow" aria-hidden="true"></div>
-<main class="legal" style="min-height:100vh;display:flex;align-items:center">
+<main class="legal" style="min-height:100vh;display:flex;align-items:center;padding:60px 0">
   <div class="wrap">
     <p class="sec-label"><span class="n">ERR</span>404 // Signal verloren</p>
     <h1 style="font-size:clamp(64px,18vw,220px)">404</h1>
     <p class="lead">Diese Seite existiert nicht. Oder April hat sie versteckt. Beides möglich.</p>
     <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:32px">
       <a class="btn btn-solid" href="/">Zur Startseite</a>
-      <a class="btn" href="/politics-ai/">Politics AI</a>
+      <a class="btn" href="/#projekt">Projekt anfragen</a>
     </div>
+    <nav aria-label="Beliebte Seiten">
+      <ul class="nf-links">
+        <li><a href="/webdesign/">Webdesign <span>→</span></a></li>
+        <li><a href="/softwareentwicklung/">Software &amp; Apps <span>→</span></a></li>
+        <li><a href="/werbung/">Werbung &amp; Content <span>→</span></a></li>
+        <li><a href="/3d-visualisierung/">3D-Visualisierung <span>→</span></a></li>
+        <li><a href="/logo-design/">Logo-Erneuerung <span>→</span></a></li>
+        <li><a href="/portfolio/">Portfolio <span>→</span></a></li>
+        <li><a href="/politics-ai/">Politics AI <span>→</span></a></li>
+        <li><a href="/ueber-uns/">Über uns <span>→</span></a></li>
+      </ul>
+    </nav>
   </div>
 </main>
 </body>
