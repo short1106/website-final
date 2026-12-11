@@ -889,3 +889,51 @@ a.demo-card:hover{transform:translateY(-6px);border-color:var(--line-2)}
 .foot-cert .cb-star{width:13px;height:13px}
 @media (max-width:640px){.cert-meta div{grid-template-columns:1fr;gap:2px}.cert-seal{width:72px;height:72px;right:4px;top:-14px}.cert-seal b{font-size:17px}}
 @media (prefers-reduced-motion:reduce){.cert-card::after{animation:none}}
+
+/* ==========================================================================
+   Polish (unslop, Dezember 2026)
+   Ruhige Bedienelemente, Farbe und Bewegung nur in den zwei Momenten:
+   Partikel-D mit Dream/Design/Develop/Dominate und die Punkte-Weltkugel.
+   ========================================================================== */
+:root{--accent-ink:#d65ad0;--btn:#b31eab;--btn-hover:#c52bbd}
+
+/* Farbe: kein Verlaufstext, keine Farbwolken, keine Leuchtschatten */
+.h2 em,.sr-title em,.sv-title em,.grad-text,.slogan-track span:nth-child(4n){background:none;-webkit-text-fill-color:currentColor;color:var(--accent-ink)}
+.bg-glow,.sv-hero::before{display:none}
+.bg-grid{opacity:.45}
+.cert-sec{background:none}
+.sv-ico{background:none;animation:none}
+.btn-solid{background:var(--btn);box-shadow:none}
+.btn-solid:hover{background:var(--btn-hover)}
+.chips button[aria-pressed=true]{background:var(--btn);box-shadow:none}
+.step.on .step-dot{box-shadow:0 0 0 4px rgba(192,32,184,.14)}
+.april-av,.ab-photo{box-shadow:0 20px 40px -24px rgba(0,0,0,.9)}
+.ab-photo{border-color:var(--line)}
+.cb-star{filter:none}
+.cert-badge{background:var(--surface);border-color:rgba(255,209,102,.35)}
+.cert-card{box-shadow:0 30px 70px -36px rgba(0,0,0,.95)}
+.cert-card::after{display:none}
+.cert-seal{box-shadow:0 10px 24px -14px rgba(0,0,0,.8)}
+.wipe img{filter:none}
+
+/* Typo: Satzschreibung statt Großbuchstaben, ruhigere Gewichte */
+.h2{font-weight:600;letter-spacing:-.03em}
+.sec-label{text-transform:none;letter-spacing:.02em;font-size:13px;margin-bottom:24px;color:var(--accent-ink)}
+.nav-links a{font-family:var(--sans);font-size:14px;letter-spacing:0;text-transform:none}
+.btn{font-family:var(--sans);font-size:15px;font-weight:500;letter-spacing:0;text-transform:none;min-height:48px;padding:0 24px}
+.link-arrow{font-family:var(--sans);font-size:14px;letter-spacing:0;text-transform:none;color:var(--accent-ink)}
+.hero-kicker{font-size:12px;letter-spacing:.02em;text-transform:none}
+.svc li,.pill,.case-tag,.facts div,.stat,.crumbs,.facts-list dt,.cert-meta dt,.footer h3,.field label,.globe-tip,.cfg-meter,.pf-index em,.legal-card h2,.ms-h{text-transform:none;letter-spacing:.02em}
+.svc li,.pill,.facts div,.cert-meta dt,.footer h3{font-size:12px}
+
+/* Rand: nur noch der dünne Fortschrittsbalken oben */
+.hud-r,.hud-bl,.hud-br{display:none}
+
+/* Bewegung: keine Dauerschleifen ohne Grund, keine transition:all */
+.photo::after,.cert-card::after{animation:none;display:none}
+.svc [class*="ico-"] *,.svc .cube{animation-play-state:paused}
+.svc:hover [class*="ico-"] *,.svc:hover .cube,.svc:focus-within [class*="ico-"] *{animation-play-state:running}
+.decide button,.cascade div,.concepts button,.bub,.step-dot,.field label,.toast,.eh-steps li,.chips button,.sr-list button,.sr-ctrl button{transition-property:color,background-color,border-color,opacity,transform}
+.svc::before,.sg-card::before{display:none}
+.rv-mask.in{clip-path:inset(-.1em -.1em -.3em -.1em)}
+.ch span{text-transform:none;letter-spacing:.02em;font-size:12px}

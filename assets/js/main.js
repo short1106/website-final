@@ -253,9 +253,7 @@ $$(".tilt").forEach(card => {
     const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
     card.style.setProperty("--mx", x * 100 + "%");
     card.style.setProperty("--my", y * 100 + "%");
-    if (FINE && !RM) card.style.transform = `perspective(900px) rotateX(${(0.5 - y) * 5}deg) rotateY(${(x - 0.5) * 6}deg)`;
   });
-  card.addEventListener("pointerleave", () => (card.style.transform = ""));
 });
 $$(".tilt-b").forEach(b => {
   b.addEventListener("pointermove", e => {
@@ -747,7 +745,7 @@ $$(".svc-pick").forEach(b => b.addEventListener("click", () => cfg.pick(b.datase
   f.addEventListener("submit", async e => {
     e.preventDefault();
     const d = Object.fromEntries(new FormData(f));
-    if (d.website) { st.textContent = T("Danke! Nachricht ist raus.", "Thanks! Message sent."); f.reset(); return; } // Honeypot
+    if (d.website) { st.textContent = T("Danke. Nachricht ist raus.", "Thanks. Message sent."); f.reset(); return; } // Honeypot
     if (!d.name.trim() || !/^\S+@\S+\.\S+$/.test(d.email) || !d.message.trim()) {
       st.textContent = T("Bitte Name, gültige E-Mail und Nachricht ausfüllen.", "Please fill in name, a valid email and a message.");
       (f.querySelector(":invalid") || f.querySelector("input")).focus();
@@ -759,7 +757,7 @@ $$(".svc-pick").forEach(b => b.addEventListener("click", () => cfg.pick(b.datase
       try {
         const res = await fetch(ep, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } });
         if (!res.ok) throw 0;
-        st.textContent = T("Danke! Ich melde mich so schnell wie möglich.", "Thanks! I'll get back to you as soon as I can.");
+        st.textContent = T("Danke. Ich melde mich so schnell wie möglich.", "Thanks. I'll get back to you as soon as I can.");
         f.reset();
       } catch (err) {
         st.textContent = T("Hat nicht geklappt. Schreib mir direkt an ", "That didn't work. Email me directly at ") + CONFIG.email;
@@ -977,8 +975,8 @@ const april = (() => {
     projekte: () => T("Das große Ding? Politics AI. Probier unten die Entscheidungen aus.", "The big one? Politics AI. Try the decisions in the demo."),
     projekt: () => T("Klick dir dein Projekt zusammen. Das Briefing schreibt sich von selbst.", "Click your project together. The briefing writes itself."),
     welt: () => T("Dreh mal an der Weltkugel. Ja, die ist echt.", "Give the globe a spin. Yes, it's real."),
-    showroom: () => T("Zieh am Modell! Und probier mal Wireframe.", "Drag the model! And try wireframe."),
-    demos: () => T("Das sind echte, klickbare Demo-Seiten. Probier sie aus!", "These are real, clickable demo sites. Try them!"),
+    showroom: () => T("Zieh am Modell. Und probier mal Wireframe.", "Drag the model. And try wireframe."),
+    demos: () => T("Das sind echte, klickbare Demo-Seiten. Probier sie aus.", "These are real, clickable demo sites. Try them."),
     kontakt: () => T("Schreib ruhig. Keine Bots, nur Shaq.", "Go ahead and write. No bots, just Shaq.")
   };
   document.addEventListener("section", e => {
@@ -988,10 +986,10 @@ const april = (() => {
   document.addEventListener("booted", () => {
     if (store.get("dd_april_hi")) return;
     store.set("dd_april_hi", "1");
-    setTimeout(() => say(T("Hi, ich bin April! Tipp: Strg+K öffnet die Kommandozentrale.", "Hi, I'm April! Tip: Ctrl+K opens the command center.")), 2200);
+    setTimeout(() => say(T("Hi, ich bin April. Tipp: Strg+K öffnet die Kommandozentrale.", "Hi, I'm April. Tip: Ctrl+K opens the command center.")), 2200);
   }, { once: true });
   const meet = $("#meetApril");
-  if (meet) meet.addEventListener("click", () => say(T("Hallo zurück! Die App kommt, ich übe schon mal hier.", "Hi back! The app is coming, I'm practising here.")));
+  if (meet) meet.addEventListener("click", () => say(T("Hallo zurück. Die App kommt, ich übe schon mal hier.", "Hi back. The app is coming, I'm practising here.")));
   return { say };
 })();
 
