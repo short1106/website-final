@@ -42,39 +42,40 @@
 @font-face{font-family:"Fraunces";src:url("/demos/restaurant/fonts/fraunces.woff2") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Bricolage";src:url("/demos/restaurant/fonts/bricolage.woff2") format("woff2");font-weight:200 800;font-display:swap}
 .cs-shot{margin-top:8px}
-.cs-frame{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#0a0910}
-.cs-frame-bar{display:flex;align-items:center;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);background:#100e17;font-family:var(--mono);font-size:11px;color:var(--muted)}
+.cs-frame{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg-2)}
+.cs-frame-bar{display:flex;align-items:center;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--surface);font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero;font-size:11px;color:var(--muted)}
 .cs-frame-bar i{width:9px;height:9px;border-radius:50%;background:rgba(239,234,247,.16)}
 .cs-frame-bar span{margin-left:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cs-frame img{display:block;width:100%;height:auto;aspect-ratio:16/10}
 .cs-facts{display:grid;gap:0;margin-top:40px;border-top:1px solid var(--line)}
 .cs-facts div{display:grid;gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}
-.cs-facts dt{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(--muted)}
+.cs-facts dt{font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero;font-size:12px;letter-spacing:.02em;color:var(--muted)}
 .cs-facts dd{font-size:17px;line-height:1.5}
 @media (min-width:760px){.cs-facts div{grid-template-columns:220px 1fr;gap:24px}}
 .cs-feat{display:grid;gap:28px;align-items:center;margin-top:72px}
 .cs-feat h3{font-size:clamp(24px,3vw,32px);letter-spacing:-.02em;line-height:1.15}
 .cs-feat p{color:var(--muted);margin-top:12px;max-width:46ch;font-size:17px}
-.cs-feat .n{display:block;font-family:var(--mono);font-size:12px;color:var(--accent-ink);margin-bottom:12px}
+.cs-feat .n{display:block;font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero;font-size:12px;color:var(--accent-ink);margin-bottom:12px}
 @media (min-width:960px){.cs-feat{grid-template-columns:5fr 7fr;gap:56px}.cs-feat.rev>:first-child{order:2}}
-.cs-phones{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:16px;margin-top:48px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.cs-phones figure{scroll-snap-align:start;margin:0}
+.cs-phones{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:48px}
+@media (min-width:960px){.cs-phones{grid-template-columns:repeat(4,1fr)}}
+.cs-phones figure{margin:0}
 .cs-phones img{display:block;width:100%;height:auto;aspect-ratio:540/1169;border-radius:22px;border:1px solid var(--line)}
-.cs-phones figcaption{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:10px}
+.cs-phones figcaption{font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero;font-size:12px;color:var(--muted);margin-top:10px}
 .cs-pal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:40px}
 @media (min-width:760px){.cs-pal{grid-template-columns:repeat(4,1fr)}}
 .cs-sw{border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .cs-sw i{display:block;height:96px}
-.cs-sw p{padding:12px 14px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.cs-sw p{padding:12px 14px;font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero;font-size:12px;color:var(--muted)}
 .cs-sw b{display:block;font-family:var(--sans);font-size:15px;color:var(--text);font-weight:500}
 .cs-type{display:grid;gap:12px;margin-top:12px}
 @media (min-width:760px){.cs-type{grid-template-columns:1fr 1fr}}
 .cs-type div{border:1px solid var(--line);border-radius:10px;padding:22px}
-.cs-type p{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:10px}
+.cs-type p{font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero;font-size:12px;color:var(--muted);margin-top:10px}
 .cs-type .t1{font-family:"Fraunces",Georgia,"Times New Roman",serif;font-size:34px;font-weight:700;line-height:1.1}
 .cs-type .t2{font-family:"Bricolage",var(--sans);font-size:28px;font-weight:600;line-height:1.1}
 @media (min-width:760px){.sg-grid.cs-g2{grid-template-columns:repeat(2,1fr)}}
-.cs-note{margin-top:28px;font-family:var(--mono);font-size:12px;color:var(--muted);max-width:70ch}
+.cs-note{margin-top:28px;font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero;font-size:12px;color:var(--muted);max-width:70ch}
 </style>
 </head>
 <body data-page="portfolio">
