@@ -288,6 +288,9 @@ footer{border-top:1px solid var(--line-soft);padding:40px 0 48px;font-size:13px;
 .foot-links{display:flex;gap:18px;font-family:var(--mono);font-variant-numeric:tabular-nums slashed-zero;font-size:12px}
 .foot-links button{text-decoration:underline;text-underline-offset:4px;color:var(--muted);padding:10px 0}
 .foot-links button:hover{color:var(--text)}
+.foot-links a{text-decoration:underline;text-underline-offset:4px;color:var(--muted);padding:10px 0}
+.foot-links a:hover{color:var(--text)}
+@media (max-width:640px){.foot-links{flex-wrap:wrap}}
 @media (min-width:900px){.foot{flex-direction:row;align-items:center;justify-content:space-between}}
 
 /* overlays */
@@ -645,6 +648,8 @@ code,kbd,pre{font-variant-numeric:tabular-nums slashed-zero}
     <div class="foot-links">
       <button type="button" data-open="impressum">Legal notice</button>
       <button type="button" data-open="datenschutz">Privacy</button>
+      <a href="/kuendigen/" hreflang="de">Cancel contracts here</a>
+      <a href="/dulidan-one/" hreflang="de">Beta key with Dulidan One</a>
       <button type="button" data-consent-open hidden>Cookie settings</button>
       <span class="mono" style="padding:10px 0">© <span id="year">2026</span> Dulidan Studios</span>
     </div>
