@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verträge hier kündigen · Dulidan Studios</title>
+<meta name="description" content="Dulidan One oder andere Verträge bei Dulidan Studios einfach online kündigen.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dulidan Studios">
+<meta property="og:title" content="Verträge hier kündigen · Dulidan Studios">
+<meta property="og:description" content="Dulidan One oder andere Verträge bei Dulidan Studios einfach online kündigen.">
+<meta property="og:url" content="https://dulidan-studios.com/kuendigen/">
+<meta property="og:image" content="https://dulidan-studios.com/assets/img/og.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#07060b">
+<link rel="canonical" href="https://dulidan-studios.com/kuendigen/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/main.css">
+<script src="/assets/js/consent.js" defer></script>
+<script src="/assets/js/one.js" defer></script>
+<style>
+.legal-card .btn{margin-top:8px}
+.one-steps{display:grid;gap:12px;margin:16px 0 0;padding:0;list-style:none;counter-reset:s}
+.one-steps li{counter-increment:s;display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
+.one-steps li::before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:1px solid var(--line-2);font-family:var(--mono);font-size:13px;color:var(--pink)}
+.k-form{display:grid;gap:12px;margin-top:16px}
+.k-form label{min-width:0;display:grid;gap:6px;font-size:14px;color:var(--muted)}
+.k-form input,.k-form select{width:100%;min-width:0;height:48px;padding:0 14px;border-radius:8px;border:1px solid var(--line-2);background:var(--bg-2);color:var(--text);font:inherit}
+.k-form input:focus-visible,.k-form select:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.k-form .btn{justify-self:start}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="fx fx-noise" aria-hidden="true"></div>
+<header class="nav scrolled">
+  <a class="nav-logo" href="/" aria-label="Dulidan Studios, zur Startseite"><img src="/assets/img/logo-full.webp" alt="Dulidan Studios" width="458" height="115"></a>
+  <a class="chip-btn" href="/">← Zurück zur Startseite</a>
+</header>
+<main id="main" class="legal">
+  <div class="wrap" style="max-width:860px">
+    <p class="sec-label"><span class="n">§</span>Kündigung</p>
+    <h1>Verträge hier kündigen</h1>
+    <section class="legal-card">
+      <h2>Dulidan One kündigen</h2>
+      <p>Du kannst dein Abo jederzeit zum Ende des laufenden Monats kündigen. Danach wird nichts mehr abgebucht. Dein Dulidan-Konto bleibt bestehen.</p>
+      <div data-one-on="cancel" hidden>
+        <p>Dein Abo läuft über Digistore24. Dort kündigst du direkt mit deiner Bestellnummer oder deiner E-Mail-Adresse und bekommst sofort eine Bestätigung.</p>
+        <a class="btn btn-solid mag" href="/kuendigen/" data-one-link="cancel" rel="noopener"><span>Jetzt bei Digistore24 kündigen</span></a>
+      </div>
+    </section>
+    <section class="legal-card">
+      <h2>Kündigung per Formular</h2>
+      <p>Fülle die Felder aus und klicke auf „Jetzt kündigen“. Dein E-Mail-Programm öffnet sich mit der fertigen Kündigung, du musst sie nur noch absenden. Wir bestätigen dir den Eingang per E-Mail mit Datum und Uhrzeit.</p>
+      <form class="k-form" id="kForm" novalidate>
+        <label>Vor- und Nachname<input name="name" required autocomplete="name"></label>
+        <label>E-Mail-Adresse, mit der du bestellt hast<input name="email" type="email" required autocomplete="email"></label>
+        <label>Bestellnummer (falls zur Hand)<input name="order"></label>
+        <label>Was möchtest du kündigen?<select name="what"><option>Dulidan One (Abo)</option><option>Anderer Vertrag</option></select></label>
+        <label>Zu wann?<select name="when"><option>Zum nächstmöglichen Zeitpunkt</option><option>Außerordentlich (bitte Grund in der E-Mail angeben)</option></select></label>
+        <button class="btn btn-solid mag" type="submit">Jetzt kündigen</button>
+      </form>
+      <p>Lieber direkt? Schreib an <a href="mailto:info@dulidan-studios.com?subject=K%C3%BCndigung%20Dulidan%20One">info@dulidan-studios.com</a> mit Betreff „Kündigung Dulidan One“.</p>
+    </section>
+    <script>
+    document.getElementById("kForm").addEventListener("submit",function(e){e.preventDefault();var f=e.target,d=new FormData(f);if(!f.reportValidity())return;
+    var b="Hiermit kündige ich folgenden Vertrag:\n\nVertrag: "+d.get("what")+"\nZeitpunkt: "+d.get("when")+"\nName: "+d.get("name")+"\nE-Mail: "+d.get("email")+"\nBestellnummer: "+(d.get("order")||"nicht angegeben")+"\nErstellt am: "+new Date().toLocaleString("de-DE")+"\n\nBitte bestätigt mir den Eingang der Kündigung.";
+    location.href="mailto:info@dulidan-studios.com?subject="+encodeURIComponent("Kündigung "+d.get("what"))+"&body="+encodeURIComponent(b);});
+    </script>
+  </div>
+</main>
+<footer class="footer" style="padding-top:28px">
+  <div class="wrap"><div class="footer-bottom" style="margin-top:0;border-top:0">
+    <span>© <span class="js-year">2026</span> Dulidan Studios · Theodor-Fontane-Weg 11 · 74613 Öhringen</span>
+    <span><a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/kuendigen/">Verträge hier kündigen</a> <button type="button" data-consent-open hidden>Cookie-Einstellungen</button></span>
+  </div></div>
+</footer>
+<script>document.querySelectorAll(".js-year").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
+</body>
+</html>

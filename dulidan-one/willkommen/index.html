@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Willkommen bei Dulidan One · Dulidan Studios</title>
+<meta name="description" content="Willkommen bei Dulidan One: So bekommst du Dulidan Web und dein One-Konto.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dulidan Studios">
+<meta property="og:title" content="Willkommen bei Dulidan One · Dulidan Studios">
+<meta property="og:description" content="Willkommen bei Dulidan One: So bekommst du Dulidan Web und dein One-Konto.">
+<meta property="og:url" content="https://dulidan-studios.com/dulidan-one/willkommen/">
+<meta property="og:image" content="https://dulidan-studios.com/assets/img/og.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#07060b">
+<link rel="canonical" href="https://dulidan-studios.com/dulidan-one/willkommen/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/main.css">
+<script src="/assets/js/consent.js" defer></script>
+<script src="/assets/js/one.js" defer></script>
+<style>
+.legal-card .btn{margin-top:8px}
+.one-steps{display:grid;gap:12px;margin:16px 0 0;padding:0;list-style:none;counter-reset:s}
+.one-steps li{counter-increment:s;display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
+.one-steps li::before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:1px solid var(--line-2);font-family:var(--mono);font-size:13px;color:var(--pink)}
+.k-form{display:grid;gap:12px;margin-top:16px}
+.k-form label{min-width:0;display:grid;gap:6px;font-size:14px;color:var(--muted)}
+.k-form input,.k-form select{width:100%;min-width:0;height:48px;padding:0 14px;border-radius:8px;border:1px solid var(--line-2);background:var(--bg-2);color:var(--text);font:inherit}
+.k-form input:focus-visible,.k-form select:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.k-form .btn{justify-self:start}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="fx fx-noise" aria-hidden="true"></div>
+<header class="nav scrolled">
+  <a class="nav-logo" href="/" aria-label="Dulidan Studios, zur Startseite"><img src="/assets/img/logo-full.webp" alt="Dulidan Studios" width="458" height="115"></a>
+  <a class="chip-btn" href="/">← Zurück zur Startseite</a>
+</header>
+<main id="main" class="legal">
+  <div class="wrap" style="max-width:860px">
+    <p class="sec-label"><span class="n">ONE</span>Willkommen</p>
+    <h1>Willkommen bei Dulidan One</h1>
+    <section class="legal-card">
+      <h2>So geht es weiter</h2>
+      <ol class="one-steps">
+        <li><div><strong>Dulidan Web herunterladen.</strong><br>
+          <span data-one-on="download" hidden><a class="btn btn-solid mag" href="/dulidan-one/willkommen/" data-one-link="download" rel="noopener"><span>Dulidan Web herunterladen</span></a></span>
+          <span data-one-off="download">Den Download-Link bekommst du in den nächsten Minuten per E-Mail.</span></div></li>
+        <li><div><strong>Dulidan-Konto anlegen</strong> oder anmelden, mit derselben E-Mail-Adresse wie bei der Bestellung. So können wir dein One-Abzeichen zuordnen.</div></li>
+        <li><div><strong>Passwort gut aufheben.</strong> Deine Daten sind Ende-zu-Ende verschlüsselt. Ein vergessenes Passwort lässt sich nicht zurücksetzen.</div></li>
+        <li><div><strong>Beta-Key für Politics AI</strong> kommt automatisch per E-Mail, sobald die Beta startet.</div></li>
+      </ol>
+    </section>
+    <section class="legal-card">
+      <h2>Fragen?</h2>
+      <p>Schreib an <a href="mailto:info@dulidan-studios.com">info@dulidan-studios.com</a>. Kündigen kannst du jederzeit über <a href="/kuendigen/">Verträge hier kündigen</a>.</p>
+    </section>
+  </div>
+</main>
+<footer class="footer" style="padding-top:28px">
+  <div class="wrap"><div class="footer-bottom" style="margin-top:0;border-top:0">
+    <span>© <span class="js-year">2026</span> Dulidan Studios · Theodor-Fontane-Weg 11 · 74613 Öhringen</span>
+    <span><a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/kuendigen/">Verträge hier kündigen</a> <button type="button" data-consent-open hidden>Cookie-Einstellungen</button></span>
+  </div></div>
+</footer>
+<script>document.querySelectorAll(".js-year").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
+</body>
+</html>
